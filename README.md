@@ -40,9 +40,6 @@ I enjoy turning ideas into reality using modern web technologies, advanced anima
 - Netlify / Vercel  
 - Excalidraw (Flowcharts & Wireframes)  
 - Framer (UI Design & Prototyping)
-
-### Contributions
-## ![GitSkins Heatmap](https://www.gitskins.com/api/section/heatmap?username=akdevme&theme=aurora&v=profile-preview-2&style=terminal&mode=dark)
 ---
 
 ## 📫 Contact Me
